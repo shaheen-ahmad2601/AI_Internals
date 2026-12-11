@@ -81,6 +81,8 @@
 
 ## 1. What Is a Large Language Model?
 
+![LLM Internals: From Prompt to Output](images/llm-internals-overview.png)
+
 A **language model** is a function that assigns probabilities to sequences of text. In practice, a modern LLM answers one question over and over:
 
 > *Given all the text so far, what is the probability of each possible next token?*
